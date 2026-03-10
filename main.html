@@ -1,40 +1,175 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>網頁作業</title>
+    <title>我的作品集 | 前端設計師</title>
 </head>
 <body>
     <header>
-        <h1>網頁作業</h1>
-        <h2>我的作品集</h2>
-        <nav>
-            <ul>
-                <li><a href="main.html">首頁</a></li>
-                <li><a href="about.html">關於我</a></li>
-                <li><a href="projects.html">作品集</a></li>
-                <li><a href="contact.html">聯絡我</a></li>
-            </ul>
-        </nav>
+        <div class="header-container">
+            <div class="logo">
+                <img src="image/andsproject-girl-9599953_1920.png" alt="個人標誌" class="logo-image">
+                <h1>我的作品集</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">首頁</a></li>
+                    <li><a href="#about">關於我</a></li>
+                    <li><a href="#portfolio">作品集</a></li>
+                    <li><a href="#contact">聯絡方式</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
+
     <main>
-        <section>
-            <h3>歡迎來到我的作品集</h3>
-            <p>這裡展示了我過去的專案和作品，請隨意瀏覽！</p>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2 class="hero-title">歡迎來到Assignment-2</h2>
+                <p class="hero-subtitle">創意設計 × 技術開發 = 完美的數位體驗</p>
+                <p class="hero-description">我是資管二的學生，致力於努力學習不要被當。</p>
+                <button class="cta-button" id="manifestBtn">我的行動宣言</button>
+            </div>
         </section>
-        <section class="about">about me</section>
-        <section class="portfolio">
-            <h3>作品</h3>
-            <ul>
-                <li><a href="project1.html">a</a></li>
-                <li><a href="project2.html">b</a></li>
-                <li><a href="project3.html">c</a></li>
-            </ul>
+
+        <div id="manifestModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <p class="manifest-text"> 
+                    <ul>
+                        <li>1. Python程式設計</li>
+                        <li>2. JavaScript美編</li>
+                        <li>3. CSS排</li>
+                        <li>4. HTML設計</li>
+                        <li>5. 希望上課盡量不要睡著</li>
+                    </ul>
+                </p>
+            </div>
+        </div>
+
+        <section class="about" id="about">
+            <div class="about-container">
+                <div class="about-image">
+                    <div class="placeholder-image"><img src="image/andsproject-girl-8435339_1920.png" alt="個人照片", width="300px"></div>
+                </div>
+                <div class="about-text">
+                    <h2>關於我</h2>
+                    <p>
+                        我是聯合大學的資管二甲的學生，<br>
+                        熱愛前端設計和開發，指導老師是陳博智老師。
+                    </p>
+                    <p>
+                        在我的學習生涯中，我致力於：
+                    </p>
+                    <ul class="about-list">
+                        <li>1. 認真上課</li>
+                        <li>2. 認真學習</li>
+                        <li>3. 完成作業</li>
+                        <li>4. 學習知識</li>
+                        <li>5. 解決問題</li>
+                    </ul>
+                </div>
+            </div>
         </section>
-        <footer>
-            <p>&copy; 2026 我的作品集. All rights reserved.</p>
-        </footer>
+
+        <section class="portfolio" id="portfolio">
+            <h2>我的作品</h2>
+            <p class="section-subtitle">展示我過去的專案成果</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="card-image">🎨</div>
+                    <h3>響應式網站設計</h3>
+                    <p>使用HTML、CSS和JavaScript打造的現代化響應式網站。包含流暢的動畫效果和優秀的SEO優化。</p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image">📱</div>
+                    <h3>行動應用UI設計</h3>
+                    <p>為iOS和Android平台設計的使用者介面。著重於直觀的導航和視覺美感。</p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image">⚙️</div>
+                    <h3>Web應用程式開發</h3>
+                    <p>開發的全棧Web應用，包含前端和後端整合、資料庫設計及API開發。</p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image">🎬</div>
+                    <h3>互動式演示頁面</h3>
+                    <p>使用進階CSS和JavaScript製作的互動式頁面，提供沉浸式的使用者體驗。</p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image">🛍️</div>
+                    <h3>電商平台設計</h3>
+                    <p>完整的電商解決方案，包含商品展示、購物車、支付整合及訂單管理系統。</p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image">📊</div>
+                    <h3>數據可視化儀表板</h3>
+                    <p>實時數據展示的互動式儀表板，支援圖表生成和數據分析功能。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>聯絡我</h2>
+            <div class="contact-container">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">姓名</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">電郵</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">訊息</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">發送訊息</button>
+                </form>
+                <div class="contact-info">
+                    <h3>其他聯絡方式</h3>
+                    <p> Email: pcchen@nuu.edu.tw</p>
+                    <p> 電話: +886 37-381516 </p>
+                    <p> 位置: 台灣</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 我的作品集。版權所有。</p>
+            <div class="social-links">
+                <a href="https://www.meta.com" class="social-icon">Facebook</a>
+                <a href="https://www.instagram.com" class="social-icon">Instagram</a>
+                <a href="https://www.linkedin.com" class="social-icon">LinkedIn</a>
+                <a href="https://www.github.com" class="social-icon">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const modal = document.getElementById('manifestModal');
+        const btn = document.getElementById('manifestBtn');
+        const closeBtn = document.querySelector('.close');
+
+
+        btn.addEventListener('click', function() {
+            modal.style.display = 'block';
+        });
+
+        closeBtn.addEventListener('click', function() { 
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
 </body>
 </html>
